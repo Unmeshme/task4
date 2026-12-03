@@ -17,7 +17,7 @@ func initialize_initial_state(p_time: int, p_num_delivery: Dictionary) -> void:
 	score.reset()
 	time.set_timer_val(p_time)
 	level_info.generate_counter_element(p_num_delivery)
-	
+
 func update_score() -> void:
 	score.update_score()
 
@@ -42,3 +42,6 @@ func pause_timer() -> void:
 
 func resume_timer() -> void:
 	time.resume_timer()
+
+func print()-> void:
+	print("for mr")
